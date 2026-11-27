@@ -1,0 +1,7 @@
+# Compilacion y archivos de Qt Creator (no se suben a GitHub)
+build/
+build-*/
+.qtcreator/
+*.user
+CMakeLists.txt.user*
+.qtc_clangd/
