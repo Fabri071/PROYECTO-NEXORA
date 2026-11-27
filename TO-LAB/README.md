@@ -6,11 +6,17 @@ NEXORA es una aplicación de escritorio para pequeños negocios. Esta versión d
 núcleo: **catálogo de productos, venta en el punto de venta y alertas de stock bajo**, organizado con el
 patrón **MVC** y los patrones **Factory Method** y **Observer**.
 
+## Docente
+**Roxana Evelyn Limache Calatayud**
+
 ## Integrantes
-- Quispe Rupaylla Fabrizio Alonso (CUI 20242337)
-- Quispesayhua Hancco Joseph Brayan (CUI 20242336)
-- Chirinos Rojas Kennedy (CUI 20243387)
-- Quispe Puma Usiel Suriel (CUI 20243392)
+
+| Integrante | CUI | Grupo de Teoría | Grupo de Lab |
+|---|---|:---:|:---:|
+| Quispe Rupaylla Fabrizio Alonso | 20242337 | B | D |
+| Quispe Puma Usiel Suriel | 20243392 | B | B |
+| Quispesayhua Hancco Joseph Brayan | 20242336 | B | B |
+| Chirinos Rojas Kennedy | 20243387 | B | B |
 
 ## Estructura
 
